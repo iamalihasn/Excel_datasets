@@ -1,0 +1,26 @@
+Student_ID,Course_ID,,,,,,Course_ID,Student_Name,Age,Course_name,Fee
+101,C101,,,,,,C101,Aarav Sharma,18,Data Analytics,25000
+102,C102,,,,,,C102,Priya Singh,19,Python Programming,30000
+103,C103,,,,,,C103,Rahul Kumar,20,Web Development,28000
+104,C104,,,,,,C104,Ananya Gupta,18,Machine Learning,40000
+105,C105,,,,,,C105,Vivek Mishra,21,SQL & Database,22000
+106,C101,,,,,,C101,Neha Verma,19,Data Analytics,25000
+107,C102,,,,,,C102,Rohit Das,20,Python Programming,30000
+108,C103,,,,,,C103,Sneha Roy,18,Web Development,28000
+109,C104,,,,,,C104,Aman Singh,21,Machine Learning,40000
+110,C105,,,,,,C105,Pooja Kumari,22,SQL & Database,22000
+111,C101,,,,,,C101,Karan Yadav,19,Data Analytics,25000
+112,C102,,,,,,C102,Shreya Nair,20,Python Programming,30000
+113,C103,,,,,,C103,Aditya Sharma,18,Web Development,28000
+114,C104,,,,,,C104,Riya Patel,21,Machine Learning,40000
+115,C105,,,,,,C105,Mohit Jain,22,SQL & Database,22000
+116,C101,,,,,,C101,Kavya Gupta,19,Data Analytics,25000
+117,C102,,,,,,C102,Deepak Kumar,20,Python Programming,30000
+118,C103,,,,,,C103,Nisha Singh,18,Web Development,28000
+119,C104,,,,,,C104,Arjun Mehta,21,Machine Learning,40000
+120,C105,,,,,,C105,Simran Kaur,22,SQL & Database,22000
+,,,,Student_ID,104,,,,,,
+,,,,Student_Name,Ananya Gupta,,,,,,
+,,,,Age,18,,,,,,
+,,,,Course_name,Machine Learning,,,,,,
+,,,,Fee,40000,,,,,,
